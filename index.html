@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentalOffice - Strona główna</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="index-style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container main-nav" aria-label="Nawigacja główna">
+      <a href="index.html" class="logo">RentalOffice</a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Start</a></li>
+        <li class="nav-dropdown">
+          <a href="#">Kategorie</a>
+          <ul class="dropdown-menu">
+            <li><a href="kategoria-ogrod.html">Ogród</a></li>
+            <li><a href="kategoria-sport.html">Sport</a></li>
+          </ul>
+        </li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="#regulamin">Regulamin</a></li>
+        <li><a href="#konto">Konto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container sub-bar">
+    <div class="account-badge">Konto: gość</div>
+  </div>
+
+  <main class="container page-main">
+    <section class="card hero" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Wynajmuj zamiast kupować</h1>
+      <p class="muted">
+        Po co kupować sprzęt, który przez większość roku leży w garażu? Wybierz to, czego potrzebujesz i oddaj po użyciu.
+      </p>
+
+      <div class="categories-grid" aria-label="Dostępne kategorie">
+        <a href="kategoria-ogrod.html" class="category-card">Ogród</a>
+        <a href="kategoria-sport.html" class="category-card">Sport</a>
+        <a href="#" class="category-card">Kategoria 3</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="steps-heading">
+      <h2 id="steps-heading">Jak to działa?</h2>
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-num">1. Wybierasz sprzęt</div>
+          <p class="muted">Przeglądasz kategorie i dopasowujesz ofertę.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">2. Rezerwujesz termin</div>
+          <p class="muted">Wskazujesz datę odbioru i zwrotu.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">3. Odbierasz i korzystasz</div>
+          <p class="muted">Odbierasz sprzęt w oddziale i działasz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Najczęstsze pytania</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Na ile czasu przed użyciem można dokonać anulowania rezerwacji?</summary>
+          <p>Do 3 dni przed planowanym terminem odbioru.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 RentalOffice</p>
+  </footer>
+</body>
+</html>
